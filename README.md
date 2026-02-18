@@ -1,5 +1,12 @@
 # Michael Knoche
 
+## Vision
+
+Modular Web Core is the architectural foundation for a modular mini-CMS ecosystem and downloadable business-card systems for small businesses.
+
+Built with AI-assisted development. Designed with human-first architecture.
+
+
 ## AI-driven Web Systems Designer & Architect
 
 I conceptualize modular web architectures and orchestrate AI-assisted development to turn vision into working systems.
